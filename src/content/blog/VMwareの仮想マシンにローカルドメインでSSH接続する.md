@@ -1,6 +1,6 @@
 ---
-title: 'VMwareでSSHするためにIPアドレスではなくローカルドメインを利用する'
-description: 'VMwareでSSHするためにIPアドレスではなくローカルドメインを利用する'
+title: 'VMwareの仮想マシンにローカルドメインでSSH接続する'
+description: 'VMwareの仮想マシンにローカルドメインでSSH接続する'
 pubDate: '2026/3/18'
 tags: ['Linux', 'Ubuntu', 'VMWare', 'ローカル開発環境']
 ---
